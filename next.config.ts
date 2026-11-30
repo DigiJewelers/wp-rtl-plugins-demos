@@ -13,12 +13,10 @@ if (!version) {
 }
 
 const nextConfig: NextConfig = {
+  output: 'export',
+  trailingSlash: true,
   images: {
-    remotePatterns: [
-      { protocol: "https", hostname: "lumise.com" },
-      { protocol: "https", hostname: "s3.envato.com" },
-      { protocol: "https", hostname: "market-resized.envatousercontent.com" },
-    ],
+    unoptimized: true,
   },
   env: {
     NEXT_PUBLIC_APP_VERSION: version,

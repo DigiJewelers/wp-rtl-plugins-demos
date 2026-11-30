@@ -573,7 +573,7 @@ function Gallery() {
   return (
     <section id="gallery" className="scroll-mt-28 py-24">
       <div className="px-5">
-        <SectionHeader eyebrow="نگاهی از نزدیک" title="تصاویر محیط Lumise" desc="برای دیدن بیشتر، اسلایدها را به چپ و راست بکشید." />
+        <SectionHeader eyebrow="نگاهی از نزدیک" title="تصاویر محیط لومیس" desc="برای دیدن بیشتر، اسلایدها را به چپ و راست بکشید." />
       </div>
       <div className="flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-5 pb-6 [scrollbar-width:thin] md:px-[max(1.25rem,calc((100vw-72rem)/2))]">
         {SCREENSHOTS.map((src, i) => (

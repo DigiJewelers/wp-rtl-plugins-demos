@@ -93,26 +93,77 @@ const DEMO_ICONS: Record<DemoId, LucideIcon> = {
   editor: Palette,
   admin: LayoutDashboard,
   store: Store,
-};
-
-const trustStats = [
-  {value: "4.79 / 5", label: "امتیاز از ۹۰۷ رأی", icon: Star},
-  {value: "3,000+", label: "کامنت و دیدگاه کاربران", icon: MessagesSquare},
-  {value: "13,500+", label: "مشتری در بازار بین‌المللی", icon: Globe2},
-  {value: "4,000+", label: "فایل هدیه و رایگان", icon: Gift},
-  {value: "", label: "مطمئن و بدون کد مخرب امنیتی", icon: ShieldCheck},
-  {value: "", label: "Power Elite Author", icon: Crown},
+};const trustStats = [
+  { value: "۴٫۷۹ / ۵", label: "امتیاز از ۹۰۷ رأی", icon: Star },
+  { value: "۳٬۰۰۰+", label: "کامنت و دیدگاه کاربران", icon: MessagesSquare },
+  { value: "۱۳٬۵۰۰+", label: "فروش در بازار بین‌المللی", icon: Globe2 },
+  { value: "۴٬۰۰۰+", label: "فایل هدیه و رایگان", icon: Gift },
+  { value: "", label: "مطمئن و بدون کد مخرب امنیتی", icon: ShieldCheck },
+  { value: "", label: "Power Elite Author", icon: Crown },
 ];
 
 const screenshots = [
-  {title: "محیط اصلی طراحی", subtitle: "Product Designer Interface", number: "01"},
-  {title: "قالب‌های آماده طراحی", subtitle: "Pre-built Templates", number: "02"},
-  {title: "کتابخانه تصاویر و Cliparts", subtitle: "Cliparts & Design Library", number: "03"},
-  {title: "ویرایش تصویر و افکت‌ها", subtitle: "Image Editing & Effects", number: "04"},
-  {title: "طراحی در موبایل و تبلت", subtitle: "Mobile & Tablet Editor", number: "05"},
-  {title: "خروجی و فایل آماده چاپ", subtitle: "Print-ready Export", number: "06"},
+  {
+    image: "/lumise/img/screenshots/screenshot-1.webp",
+    title: "محیط اصلی طراحی",
+    subtitle: "مشتریان می‌توانند طرح دلخواه خود را برای محصولات ایجاد و سفارش‌گذاری کنند.",
+    number: "۰۱",
+  },
+  {
+    image: "/lumise/img/screenshots/screenshot-2.webp",
+    title: "تنوع فونت‌ها",
+    subtitle: "امکان افزودن متن، انتخاب فونت و ویرایش نوشته‌ها در طرح دلخواه.",
+    number: "۰۲",
+  },
+  {
+    image: "/lumise/img/screenshots/screenshot-3.webp",
+    title: "سبد خرید محصولات سفارشی",
+    subtitle: "مشاهده محصول طراحی‌شده و افزودن آن به سبد خرید برای تکمیل سفارش.",
+    number: "۰۳",
+  },
+  {
+    image: "/lumise/img/screenshots/screenshot-4.webp",
+    title: "استیکرها و ابزار طراحی",
+    subtitle: "استفاده از استیکرهای آماده یا بارگذاری تصاویر دلخواه برای طراحی.",
+    number: "۰۴",
+  },
+  {
+    image: "/lumise/img/screenshots/screenshot-5.webp",
+    title: "داشبورد مدیریت",
+    subtitle: "نمایش آمار سفارش‌ها، استیکرها و اطلاعات کلی فروشگاه در یک نگاه.",
+    number: "۰۵",
+  },
+  {
+    image: "/lumise/img/screenshots/screenshot-6.webp",
+    title: "تنظیمات و مدیریت",
+    subtitle: "مدیریت و شخصی‌سازی تنظیمات ویرایشگر، زبان‌ها، فونت‌ها و سایر امکانات.",
+    number: "۰۶",
+  },
+  {
+    image: "/lumise/img/screenshots/screenshot-7.webp",
+    title: "مدیریت استیکرها",
+    subtitle: "افزودن و مدیریت استیکرهای رایگان و پولی برای استفاده مشتریان.",
+    number: "۰۷",
+  },
+  {
+    image: "/lumise/img/screenshots/screenshot-9.webp",
+    title: "محصولات پایه",
+    subtitle: "تعریف محصولات مختلف با قابلیت‌ها و ویژگی‌های اختصاصی برای سفارشی‌سازی.",
+    number: "۰۸",
+  },
+  {
+    image: "/lumise/img/screenshots/screenshot-10.webp",
+    title: "ساخت تمپلیت‌های آماده",
+    subtitle: "ایجاد طرح‌های آماده با ترکیب چند آیتم برای استفاده سریع مشتریان.",
+    number: "۰۹",
+  },
+  {
+    image: "/lumise/img/screenshots/screenshot-11.webp",
+    title: "دکمه سفارشی‌سازی محصول",
+    subtitle: "ورود مستقیم مشتری به ویرایشگر از طریق دکمه سفارشی‌سازی در صفحه محصول.",
+    number: "۱۰",
+  },
 ];
-
 const productTypes = [
   "تیشرت و پوشاک",
   "ماگ و لیوان",
@@ -879,15 +930,15 @@ function Hero() {
       />
 
       <div className="relative z-10 mx-auto w-full max-w-5xl text-center">
-        <Reveal>
-          <div
-            dir="ltr"
-            className="mb-8 inline-flex items-center gap-2 rounded-full border border-violet-200 bg-white/70 px-5 py-2.5 text-[10px] font-black tracking-[0.16em] text-violet-700 shadow-sm backdrop-blur sm:text-xs"
-          >
-            <Sparkles size={15}/>
-            THE PRODUCT PERSONALIZATION EXPERIENCE
-          </div>
-        </Reveal>
+        {/*<Reveal>*/}
+        {/*  <div*/}
+        {/*    dir="ltr"*/}
+        {/*    className="mb-8 inline-flex items-center gap-2 rounded-full border border-violet-200 bg-white/70 px-5 py-2.5 text-[10px] font-black tracking-[0.16em] text-violet-700 shadow-sm backdrop-blur sm:text-xs"*/}
+        {/*  >*/}
+        {/*    <Sparkles size={15}/>*/}
+        {/*    THE PRODUCT PERSONALIZATION EXPERIENCE*/}
+        {/*  </div>*/}
+        {/*</Reveal>*/}
 
         <Reveal delay={0.08}>
           <p
@@ -952,10 +1003,10 @@ function Hero() {
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             <PrimaryButton>خرید نسخه فارسی لومیس</PrimaryButton>
 
-            <OutlineButton href="#demos">
+            <OutlineButton href="#screenshots">
               <div className="flex px-7 justify-center items-center gap-2 ">
                 <MousePointer2 size={17}/>
-                مشاهده دموها
+                مشاهده اسکرین‌شات‌ها
               </div>
             </OutlineButton>
           </div>
@@ -966,8 +1017,8 @@ function Hero() {
             href="#demos"
             className="mt-14 inline-flex flex-col items-center gap-3 text-slate-400 hover:text-violet-600"
           >
-            <span dir="ltr" className="text-[9px] font-black tracking-[0.25em]">
-              EXPLORE LUMISE
+            <span dir="ltr" className="text-[13px] font-black tracking-[0.25em]">
+              اطلاعات بیشتر
             </span>
             <motion.span
               animate={{y: [0, 7, 0]}}
@@ -1155,56 +1206,51 @@ function ScreenshotSection() {
           eyebrow="INSIDE THE DESIGNER"
           title={
             <>
-              نگاهی نزدیک به <Accent>محیط Lumise</Accent>
+              نگاهی نزدیک به <Accent>محیط لومیس</Accent>
             </>
           }
           description="رابط طراحی، ابزارهای ویرایش و امکاناتی که مشتریان در مسیر ساخت محصول اختصاصی با آن کار می‌کنند."
         />
 
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-10 md:grid-cols-2 lg:gap-12">
           {screenshots.map((shot, i) => (
-            <Reveal key={shot.number} delay={i * 0.07}>
+            <Reveal key={shot.number} delay={i * 0.1}>
               <motion.figure
-                whileHover={{y: -7}}
-                className="group overflow-hidden rounded-[26px] border border-slate-200/80 bg-white p-3 shadow-[0_20px_50px_-35px_rgba(76,29,149,0.4)] transition-colors hover:border-violet-200"
+                whileHover={{ y: -6 }}
+                className="group overflow-hidden rounded-[28px] border border-slate-200/80 bg-white p-3 shadow-[0_20px_50px_-35px_rgba(76,29,149,0.4)] transition-all duration-300 hover:border-violet-200 hover:shadow-[0_25px_60px_-30px_rgba(109,40,217,0.3)]"
               >
-                {/* جایگاه تصویر — با next/image و alt مناسب جایگزین شود */}
-                <div
-                  className="relative flex aspect-[1.42/1] items-center justify-center overflow-hidden rounded-[19px] border border-dashed border-violet-200 bg-[radial-gradient(circle_at_50%_45%,rgba(139,92,246,0.12),transparent_65%)] bg-violet-50/40">
-                  <div className="text-center">
-                    <div
-                      className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-white text-violet-500 shadow-sm">
-                      <ImageIcon size={22}/>
-                    </div>
-                    <p className="text-[10px] font-bold text-slate-400">
-                      محل قرارگیری اسکرین‌شات
-                    </p>
-                    <p dir="ltr" className="mt-2 text-[9px] tracking-widest text-slate-300">
-                      lumise-{shot.number}.webp
-                    </p>
-                  </div>
+                {/* Screenshot */}
+                <div className="relative flex aspect-[16/10] items-center justify-center overflow-hidden rounded-[20px] border border-dashed border-violet-200 bg-[radial-gradient(circle_at_50%_45%,rgba(139,92,246,0.12),transparent_65%)] bg-violet-50/40">
+                  <a
+                    href={shot.image}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`مشاهده تصویر ${shot.title} در تب جدید`}
+                  >
+                    <Image src={shot.image} alt={shot.title} fill className='object-contain'/>
+                  </a>
 
                   <span
                     dir="ltr"
-                    className="absolute left-4 top-4 text-[10px] font-black text-violet-400"
+                    className="absolute left-5 top-5 flex h-9 w-9 items-center justify-center rounded-xl bg-white text-xs font-black text-violet-500 shadow-sm"
                   >
                     {shot.number}
                   </span>
                 </div>
 
-                <figcaption className="flex items-center justify-between gap-3 px-3 py-4">
-                  <div>
-                    <h3 className="text-sm font-black text-slate-900">
+                {/* Text below screenshot */}
+                <figcaption className="px-4 pb-5 pt-6">
+                  <div className="mb-3 flex items-center gap-3">
+                    <span className="h-7 w-1 rounded-full bg-violet-500" />
+
+                    <h3 className="text-lg font-black text-slate-900">
                       {shot.title}
                     </h3>
-                    <p dir="ltr" className="mt-2 text-right text-[9px] tracking-wider text-slate-400">
-                      {shot.subtitle}
-                    </p>
                   </div>
-                  <ArrowUpLeft
-                    size={18}
-                    className="shrink-0 text-slate-300 transition-all group-hover:-translate-x-1 group-hover:text-violet-600"
-                  />
+
+                  <p className="text-sm leading-8 text-slate-500">
+                    {shot.subtitle}
+                  </p>
                 </figcaption>
               </motion.figure>
             </Reveal>
@@ -1214,7 +1260,6 @@ function ScreenshotSection() {
     </section>
   );
 }
-
 // ---------------------------------------------------------------------------
 // انواع محصولات
 // ---------------------------------------------------------------------------
@@ -1415,10 +1460,10 @@ function PrintSection() {
                   key={label}
                   animate={{y: [0, i % 2 === 0 ? -7 : 7, 0]}}
                   transition={{duration: 3.5 + i * 0.4, repeat: Infinity, ease: "easeInOut"}}
-                  className="flex h-24 w-28 flex-col items-center justify-center gap-3 rounded-2xl border border-white/10 bg-[#17122A] text-violet-300 shadow-xl"
+                  className="flex h-40 w-40 flex-col items-center justify-center gap-3 rounded-2xl border border-white/10 bg-[#17122A] text-violet-300 shadow-xl"
                 >
-                  <Icon size={27}/>
-                  <span dir="ltr" className="text-xs font-black text-white">{label}</span>
+                  <Icon size={60}/>
+                  <span dir="ltr" className="text-lg font-black text-white">{label}</span>
                 </motion.div>
               ))}
             </div>
@@ -1835,10 +1880,10 @@ function FAQSection() {
           eyebrow="FREQUENTLY ASKED QUESTIONS"
           title={
             <>
-              قبل از شروع، <Accent>پاسخ سؤالاتتان</Accent>
+              پاسخ به سوالات  <Accent>متداول</Accent>
             </>
           }
-          description="پاسخ چند سؤال کاربردی درباره امکانات، نسخه فارسی، سازگاری و نحوه خرید Lumise."
+          description="پاسخ چند سؤال کاربردی درباره امکانات، نسخه فارسی، سازگاری و نحوه خرید لومیس."
         />
 
         <div className="space-y-3">
@@ -2053,9 +2098,9 @@ export default function LumiseLanding() {
 
       <main id="main">
         <Hero/>
-        <DemosSection/>
         <QuickHighlights/>
-        {/*<ScreenshotSection/>*/}
+        <ScreenshotSection/>
+        <DemosSection/>
         <ProductsSection/>
         <FeaturesSection/>
         <PrintSection/>
