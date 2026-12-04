@@ -1,0 +1,32 @@
+
+.floatingItem {
+  height: auto;
+  pointer-events: none;
+  filter: drop-shadow(0 8px 15px rgba(0, 0, 0, 0.12));
+  animation: booklyFloat 5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.float1 { animation-delay: 0s; animation-duration: 5.5s; }
+.float2 { animation-delay: 1.5s; animation-duration: 6.5s; }
+.float3 { animation-delay: 1s; animation-duration: 4s; }
+.float4 { animation-delay: 1.5s; animation-duration: 6s; }
+.float5 { animation-delay: 2.8s; animation-duration: 7s; }
+.float6 { animation-delay: 2.3s; animation-duration: 5.8s; }
+.float7 { animation-delay: 1.2s; animation-duration: 5.2s; }
+
+@keyframes booklyFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floatingItem {
+    animation: none;
+  }
+}
