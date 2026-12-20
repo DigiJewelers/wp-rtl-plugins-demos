@@ -70,7 +70,7 @@ const screenshots = [
   },
 ];
 export const metadata: Metadata = {
-  title: "Bookly SEO | ساخت خودکار صفحات سئو برای بوکلی",
+  title: "بوکیار | افزونه ساخت صفحات اختصاصی برای Bookly",
   description:
     "برای خدمات، کارمندان و دسته‌بندی‌های Bookly صفحه اختصاصی بسازید؛ با همگام‌سازی اطلاعات، لینک‌سازی داخلی و امکان رزرو مستقیم.",
 };
@@ -246,7 +246,7 @@ const faqs = [
   },
   {
     question: "آیا افزونه رتبه سایت را در گوگل تضمین می‌کند؟",
-    answer: "خیر؛ هیچ افزونه‌ای نمی‌تواند رتبه یا جایگاه مشخصی در گوگل را تضمین کند. Bookly SEO ساخت صفحات، اطلاعات ساختاریافته و لینک‌سازی داخلی را ساده‌تر می‌کند تا زیرساخت بهتری برای سئو داشته باشید.",
+    answer: "خیر؛ هیچ افزونه‌ای نمی‌تواند رتبه یا جایگاه مشخصی در گوگل را تضمین کند. Bookyar ساخت صفحات، اطلاعات ساختاریافته و لینک‌سازی داخلی را ساده‌تر می‌کند تا زیرساخت بهتری برای سئو داشته باشید.",
   },
 ];
 
@@ -261,8 +261,8 @@ function ScreenshotSection() {
         <SectionHeading
           id="screenshots-title"
           eyebrow="تصاویری از محیط افزونه"
-          title="نگاهی نزدیک به بوکلی سئو"
-          description="در این بخش، تصاویری از محیط کاربری و امکانات افزونه جانبی را مشاهده خواهید کرد."
+          title="نگاهی نزدیک به بوکیار"
+          description="در این بخش، تصاویری از محیط کاربری و امکانات افزونه بوکیار را مشاهده خواهید کرد."
         />
 
         <div className="grid gap-10 md:grid-cols-2 lg:gap-12">
@@ -310,19 +310,19 @@ function ScreenshotSection() {
   );
 }
 
-export default function BooklySeoLandingPage() {
+export default function BookyarLandingPage() {
   return (
     <main dir="rtl" lang="fa" className="min-h-screen overflow-hidden bg-white   text-slate-900 selection:bg-blue-100 selection:text-blue-900">
       {/* Header */}
       <header className="relative z-20 border-b border-slate-100 bg-white/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
-          <a href="#home" className="flex items-center gap-3" aria-label="Bookly SEO - صفحه اصلی">
+          <a href="#home" className="flex items-center gap-3" aria-label="Bookyar - صفحه اصلی">
             <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-lg shadow-blue-200">
               <Icon name="calendar" className="h-6 w-6" />
             </span>
             <span>
-              <span className="block text-lg font-black tracking-tight text-slate-950">Bookly <span className="text-blue-600">SEO</span></span>
-              <span className="block text-[10px] font-semibold tracking-wide text-slate-400">BOOKLY SEO ADD-ON</span>
+              <span className="block text-lg font-black tracking-tight text-slate-950">بوکیار</span>
+              <span className="block text-[10px] font-semibold tracking-wide text-slate-400">BOOKYAR ADD-ON</span>
             </span>
           </a>
 
@@ -350,13 +350,13 @@ export default function BooklySeoLandingPage() {
 
         <div className="mx-auto grid max-w-7xl items-center gap-2 px-5 pb-20 pt-16 sm:px-8 sm:pb-28 sm:pt-24 lg:grid-cols-[0.95fr_1.05fr] lg:gap-2 lg:pt-28">
           <div className="relative z-10">
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white/80 px-4 py-2 text-xs font-bold text-blue-700 shadow-sm shadow-blue-100/60">
+            <h1 className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white/80 px-4 py-2 text-xs font-bold text-blue-700 shadow-sm shadow-blue-100/60">
               <Icon name="sparkles" className="h-4 w-4" />
-              افزونه سئو برای Bookly
-            </div>
-            <h1 className="max-w-2xl text-[2.55rem] font-black leading-[1.42] tracking-tight text-slate-950 sm:text-5xl sm:leading-[1.35] lg:text-[4.2rem]">
-              <span className="text-4xl">ایجاد صفحات اختصاصی،</span> <span className="relative whitespace-nowrap text-blue-600">فقط با یک کلیک!</span>
+              بوکیار؛ افزونه سئو و صفحه‌سازی اختصاصی برای بوکلی
             </h1>
+            <h2 className="max-w-2xl text-[2.55rem] font-black leading-[1.42] tracking-tight text-slate-950 sm:text-5xl sm:leading-[1.35] lg:text-[4.2rem]">
+              <span className="text-4xl">ایجاد صفحات اختصاصی،</span> <span className="relative whitespace-nowrap text-blue-600">فقط با یک کلیک!</span>
+            </h2>
             <p className="mt-6 max-w-xl text-base leading-8 text-slate-600 sm:text-lg sm:leading-9">
               صدها صفحه را دستی نسازید و با هر تغییر قیمت و اطلاعات دیگر، دوباره‌کاری نکنید. برای خدمات، کارمندان و دسته‌بندی‌ها به راحتی صفحه خاص بسازید ؛ با اطلاعاتی که مستقیماً از Bookly دریافت می‌شوند. فقط با یک کلیک!
             </p>
@@ -384,7 +384,7 @@ export default function BooklySeoLandingPage() {
             {/* Main Image */}
             <Image
               src="/bookly-seo/img/landing/Bookly SEO Plugin.webp"
-              alt="Bookly SEO ADD-ON"
+              alt="افزونه بوکیار برای Bookly"
               width={1000}
               height={500}
               className="block h-auto w-full"
@@ -458,7 +458,7 @@ export default function BooklySeoLandingPage() {
           <SectionHeading
             eyebrow="مشکل آشناست؟"
             title="رزرو آنلاین دارید؛ اما صفحات قابل جستجو چطور؟"
-            description="افزونه Bookly فرایند رزرو را ساده می‌کند؛ Bookly SEO کمک می‌کند ارائه‌دهندگان، خدمات و دسته‌بندی‌های شما هم صفحه‌ای مستقل برای معرفی و دیده‌شدن در موتورهای جستجو داشته باشند."
+            description="افزونه Bookly فرایند رزرو را ساده می‌کند؛ Bookyar کمک می‌کند ارائه‌دهندگان، خدمات و دسته‌بندی‌های شما هم صفحه‌ای مستقل برای معرفی و دیده‌شدن در موتورهای جستجو داشته باشند."
           />
           <div className="grid gap-4 md:grid-cols-3">
             {[
@@ -477,7 +477,7 @@ export default function BooklySeoLandingPage() {
           <div className="mt-8 flex flex-col items-center justify-between gap-4 rounded-3xl bg-blue-600 px-7 py-6 text-white sm:flex-row sm:px-9">
             <div className="flex items-center gap-4">
               <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/15"><Icon name="zap" className="h-6 w-6" /></span>
-              <div><p className="font-black">وقتتان را صرف مدیریت صفحه‌ها نکنید.</p><p className="mt-1 text-sm text-blue-100">ساخت و هماهنگ‌سازی را به افزونه جانبی Bookly SEO بسپارید.</p></div>
+              <div><p className="font-black">وقتتان را صرف مدیریت صفحه‌ها نکنید.</p><p className="mt-1 text-sm text-blue-100">ساخت و هماهنگ‌سازی را به افزونه جانبی بوکیار بسپارید.</p></div>
             </div>
             <a href="#features" className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-extrabold text-blue-700 transition hover:bg-blue-50">راهکار را ببینید <Icon name="arrow-left" className="h-4 w-4" /></a>
           </div>
@@ -491,7 +491,7 @@ export default function BooklySeoLandingPage() {
           <SectionHeading
             eyebrow="همه‌چیز برای صفحات بهتر"
             title="از ساخت صفحه تا مسیر رزرو؛ یک جریان یکپارچه"
-            description="Bookly SEO اطلاعات افزونه بوکلی را به صفحات وردپرسی قابل مدیریت تبدیل می‌کند و ابزارهای لازم برای معرفی بهتر خدمات را کنار هم قرار می‌دهد."
+            description="بوکیار اطلاعات خدمات و کارمندان Bookly را به صفحات وردپرسی قابل مدیریت تبدیل می‌کند و ابزارهای لازم برای معرفی بهتر خدمات را کنار هم قرار می‌دهد."
           />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {features.map((feature) => (
@@ -568,7 +568,7 @@ export default function BooklySeoLandingPage() {
                 {/* Main Image */}
                 <Image
                   src="/bookly-seo/img/landing/seo.webp"
-                  alt="Bookly SEO ADD-ON"
+                  alt="افزونه بوکیار برای Bookly"
                   width={250}
                   height={500}
                   className="block h-auto mx-auto"
@@ -642,13 +642,13 @@ export default function BooklySeoLandingPage() {
           <div>
             <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-blue-700"><Icon name="code" className="h-4 w-4" /> داده‌های ساختاریافته</span>
             <h2 className="text-3xl font-black leading-[1.5] tracking-tight text-slate-950 sm:text-4xl">اطلاعات خدمات و متخصصان را برای موتورهای جستجو شفاف‌تر کنید</h2>
-            <p className="mt-5 text-sm leading-8 text-slate-600 sm:text-base">Bookly SEO برای صفحات خدمات و کارمندان داده‌های ساختاریافته JSON-LD تولید می‌کند تا نوع محتوا و ارتباط میان خدمت، قیمت و ارائه‌دهنده روشن‌تر باشد.</p>
+            <p className="mt-5 text-sm leading-8 text-slate-600 sm:text-base">Bookyar برای صفحات خدمات و کارمندان داده‌های ساختاریافته JSON-LD تولید می‌کند تا نوع محتوا و ارتباط میان خدمت، قیمت و ارائه‌دهنده روشن‌تر باشد.</p>
           </div>
           <div>
 
             <Image
               src="/bookly-seo/img/landing/schema-google.webp"
-              alt="بوکلی سئو افزونه جانبی"
+              alt="بوکیار افزونه جانبی"
               width={1000}
               height={90}
             />
@@ -673,7 +673,7 @@ export default function BooklySeoLandingPage() {
       {/* FAQ */}
       <section id="faq" className="scroll-mt-24 py-20 sm:py-28">
         <div className="mx-auto max-w-4xl px-5 sm:px-8">
-          <SectionHeading eyebrow="پاسخ پرسش‌ها" title="قبل از شروع، این‌ها را بدانید" description="پاسخ چند سؤال رایج درباره ساخت صفحات و هماهنگی اطلاعات Bookly SEO." />
+          <SectionHeading eyebrow="پاسخ پرسش‌ها" title="قبل از شروع، این‌ها را بدانید" description="پاسخ چند سؤال رایج درباره ساخت صفحات و هماهنگی اطلاعات Bookyar." />
           <div className="space-y-3">
             {faqs.map((faq, index) => (
               <details key={faq.question} className="group rounded-2xl border border-slate-200 bg-white p-5 open:border-blue-200 open:bg-blue-50/40 sm:p-6">
@@ -694,7 +694,7 @@ export default function BooklySeoLandingPage() {
           <div className="absolute -right-20 -top-28 h-72 w-72 rounded-full border-[40px] border-white/5" />
           <div className="absolute -bottom-32 -left-20 h-80 w-80 rounded-full border-[50px] border-white/5" />
           <div className="relative mx-auto max-w-3xl">
-            <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-bold text-blue-50"><Icon name="sparkles" className="h-4 w-4" /> Bookly SEO Add-on</span>
+            <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-bold text-blue-50"><Icon name="sparkles" className="h-4 w-4" /> Bookyar Add-on</span>
             <h2 className="mt-6 text-3xl font-black leading-[1.5] sm:text-4xl">برای هر خدمت، یک مسیر روشن تا رزرو بسازید.</h2>
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-8 text-blue-100 sm:text-base">صفحه‌سازی دستی و به‌روزرسانی‌های تکراری را کنار بگذارید. خدمات، کارمندان و دسته‌بندی‌های Bookly را به صفحات قابل مدیریت و آماده بهینه‌سازی تبدیل کنید.</p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
@@ -711,9 +711,9 @@ export default function BooklySeoLandingPage() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-8 text-center sm:px-8 md:flex-row md:text-right">
           <a href="#home" className="flex items-center gap-2.5">
             <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-blue-600 text-white"><Icon name="calendar" className="h-5 w-5" /></span>
-            <span className="text-sm font-black text-slate-900">Bookly <span className="text-blue-600">SEO</span></span>
+            <span className="text-sm font-black text-slate-900">بوکیار</span>
           </a>
-          <p className="text-xs leading-6 text-slate-400">افزونه سئو بوکلی؛ راهی ساده‌تر برای ساخت و مدیریت صفحات خدمات و کارمندان.</p>
+          <p className="text-xs leading-6 text-slate-400">بوکیار؛ راهی ساده‌تر برای ساخت و مدیریت صفحات خدمات و کارمندان.</p>
           <a href="#home" className="text-xs font-bold text-blue-600 transition hover:text-blue-800">بازگشت به بالا ↑</a>
         </div>
       </footer>

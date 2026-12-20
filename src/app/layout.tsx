@@ -1,5 +1,3 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import localFont from "next/font/local"
 
@@ -24,17 +22,17 @@ const font = localFont({
 // };
 //
 
-import { Analytics } from '@vercel/analytics/next';
-
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({children}: LayoutProps<"/">) {
   return (
-    <html lang="fa" dir="rtl"      suppressHydrationWarning>
+    <html lang="fa"
+          dir="rtl"
+          suppressHydrationWarning>
     <head>
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta name="viewport"
+            content="width=device-width, initial-scale=1.0"/>
       <title></title>
     </head>
-      <body className={`${font.className}`}>{children}</body>
-      <Analytics />
+    <body className={`${font.className}`}>{children}</body>
     </html>
   );
 }

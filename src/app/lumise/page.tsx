@@ -17,12 +17,11 @@
 */
 
 import type {Metadata} from "next";
-
-import LumiseLanding from "./LumiseLanding";
 import {DEMOS, FAQS, RATING, URLS} from "./content";
+import LumiseClassicPage from "@/app/lumise/lumise-classic-page";
 
 const TITLE =
-  "افزونه Lumise فارسی | طراحی آنلاین محصول و شخصی‌سازی در ووکامرس";
+  "افزونه لومیس فارسی | طراحی آنلاین محصول و شخصی‌سازی در ووکامرس";
 
 const DESCRIPTION =
   "Lumise افزونه طراحی آنلاین محصول برای وردپرس و ووکامرس است؛ طراحی تیشرت، ماگ، قاب موبایل و محصولات چاپی با پیش‌نمایش زنده و خروجی آماده چاپ PDF، SVG و PNG. نسخه کاملاً فارسی و راست‌چین.";
@@ -138,7 +137,7 @@ export default function Page() {
         }}
       />
 
-      <LumiseLanding/>
+      <LumiseClassicPage/>
     </>
   );
 }
